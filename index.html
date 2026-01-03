@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ammi Ki Dukaan | Bachchon ka Jahan</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      scroll-behavior: smooth;
+    }
+    .text-tata-blue { color: #1F4AA8; }
+    .bg-tata-blue { background-color: #1F4AA8; }
+    .border-tata-blue { border-color: #1F4AA8; }
+    .text-goprakritik-green { color: #15803d; } /* Soft corporate green */
+    
+    .btn-primary {
+      background-color: #1F4AA8;
+      color: white;
+      transition: all 0.3s ease;
+    }
+    .btn-primary:hover {
+      background-color: #16367a;
+      transform: translateY(-1px);
+    }
+    .fade-in {
+      animation: fadeIn 0.8s ease-out forwards;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    
+    /* Subtle highlighter effect for Creativity */
+    .highlighter {
+      position: relative;
+      white-space: nowrap;
+    }
+    .highlighter::after {
+      content: "";
+      position: absolute;
+      left: -2px;
+      right: -2px;
+      bottom: 6px;
+      height: 35%;
+      background-color: rgba(254, 240, 138, 0.6); /* Soft pastel yellow */
+      z-index: -1;
+      border-radius: 2px;
+    }
+  </style>
+<script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react-router-dom": "https://esm.sh/react-router-dom@^7.11.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body class="bg-white text-gray-800">
+  <div id="root"></div>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>
